@@ -1,0 +1,21 @@
+{
+  "language": "Язык",
+  "welcome_to_rush": "ДОБРО ПОЖАЛОВАТЬ В RUSH\nKEBAB!",
+  "combine_taste": "Собери вкус, азарт и бонусы в одном приложении",
+  "i_accept": "Я принимаю",
+  "terms_of_use": "условия использования",
+  "of_this_application": "этого приложения",
+  "registration": "Регистрация",
+  "enter_your_phone_number": "Введите свой номер телефона",
+  "phone_number_invalid": "Этот номер телефоне недействителен",
+  "next": "Далее",
+  "enter_code": "Введите код",
+  "a_code_has_been_sent": "Код был отправлен на ваш номер телефона\nВведите его ниже",
+  "main_page": "Главная страница",
+  "inbox": "Входящие",
+  "games": "Игры",
+  "my_sets": "Мои наборы",
+  "settings": "Настройки",
+  "fetching_info_about_latest_products": "Получение информации о последних продуктах",
+  "add_to_chart": "Добавить в корзину"
+}

@@ -1,0 +1,21 @@
+{
+  "language": "Language",
+  "welcome_to_rush": "WELCOME TO RUSH\nKEBAB!",
+  "combine_taste": "Combine taste, excitement, and rewards in one app",
+  "i_accept": "I accept",
+  "terms_of_use": "terms of use",
+  "of_this_application": "of this application",
+  "registration": "Registration",
+  "enter_your_phone_number": "Enter your phone number",
+  "phone_number_invalid": "This Phone number is invalid",
+  "next": "Next",
+  "enter_code": "Enter code",
+  "a_code_has_been_sent": "A code has been sent to your mobile number\nEnter it below",
+  "main_page": "Main page",
+  "inbox": "Inbox",
+  "games": "Games",
+  "my_sets": "My Sets",
+  "settings": "Settings",
+  "fetching_info_about_latest_products": "Fetching info about latest products",
+  "add_to_chart": "Add to chart"
+}

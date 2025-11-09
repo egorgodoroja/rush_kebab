@@ -1,0 +1,21 @@
+{
+  "language": "Limba",
+  "welcome_to_rush": "BUN VENIT LA RUSH\nKEBAB!",
+  "combine_taste": "Combină gustul, adrenalina și bonusurile într-o singură aplicație",
+  "i_accept": "Accept",
+  "terms_of_use": "termenii de utilizare",
+  "of_this_application": "ai acestei aplicații",
+  "registration": "Înregistrare",
+  "enter_your_phone_number": "Introdu numărul tău de telefon",
+  "phone_number_invalid": "Acest numar de telefon nu este valid",
+  "next": "Următorul",
+  "enter_code": "Introdu codul",
+  "a_code_has_been_sent": "Un cod a fost trimis la numărul tău de telefon\nIntrodu-l mai jos",
+  "main_page": "Pagina principală",
+  "inbox": "Mesaje",
+  "games": "Jocuri",
+  "my_sets": "Seturile mele",
+  "settings": "Setări",
+  "fetching_info_about_latest_products": "Se încarcă informațiile despre cele mai noi produse",
+  "add_to_chart": "Adaugă în coș"
+}
